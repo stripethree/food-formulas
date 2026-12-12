@@ -5,14 +5,14 @@
 * 1 medium onion, chopped
 * 1 medium bell pepper chopped
 * 3 jalapeños, deseeded and diced
-* 1 ts olive oil
-* 2 ts chopped garlic
-* 1 teaspoon cumin
-* 1 teaspoon chili powder
-* 1 teaspoon oregano
-* 1 teaspoon smoked paprika
-* 1/2 teaspoon ground bay leaves
-* 1/4 teaspoon black pepper
+* 1 Tbsp olive oil
+* 2 Tbsp chopped garlic
+* 1 tsp cumin
+* 1 tsp chili powder
+* 1 tsp oregano
+* 1 tsp smoked paprika
+* 1/2 tsp ground bay leaves
+* 1/4 tsp black pepper
 * 2 bay leaves
 * 1 lb chicken, cooked and shredded
 * 1 (15 oz) can chopped peeled tomatoes
